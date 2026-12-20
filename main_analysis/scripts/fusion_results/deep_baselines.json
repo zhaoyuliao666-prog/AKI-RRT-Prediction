@@ -1,0 +1,84 @@
+{
+ "LSTM": {
+  "val_auc": 0.8489524077364593,
+  "test": {
+   "auc": 0.8696653019344994,
+   "auc_ci95": [
+    0.8451785409214552,
+    0.8923138342127577
+   ],
+   "accuracy_at_0.5": 0.7665726375176305,
+   "n": 1418,
+   "y_true": "[removed from Additional file 2: 1418 row-level values]",
+   "y_prob": "[removed from Additional file 2: 1418 row-level values]"
+  },
+  "external": {
+   "auc": 0.7919304125206094,
+   "auc_ci95": [
+    0.7751049133679092,
+    0.8072319979263437
+   ],
+   "accuracy_at_0.5": 0.7059571761712953,
+   "n": 4717,
+   "y_true": "[removed from Additional file 2: 4717 row-level values]",
+   "y_prob": "[removed from Additional file 2: 4717 row-level values]"
+  },
+  "note": "LSTM: static MLP + LSTM over (k1, k2), seven channels"
+ },
+ "DuETT_style_transformer": {
+  "val_auc": 0.8337019187748476,
+  "test": {
+   "auc": 0.8634323957878747,
+   "auc_ci95": [
+    0.8376918853325008,
+    0.8866617251233946
+   ],
+   "accuracy_at_0.5": 0.7221438645980254,
+   "n": 1418,
+   "y_true": "[removed from Additional file 2: 1418 row-level values]",
+   "y_prob": "[removed from Additional file 2: 1418 row-level values]"
+  },
+  "external": {
+   "auc": 0.7840406732798425,
+   "auc_ci95": [
+    0.7673816235088646,
+    0.8001126780964599
+   ],
+   "accuracy_at_0.5": 0.647869408522366,
+   "n": 4717,
+   "y_true": "[removed from Additional file 2: 4717 row-level values]",
+   "y_prob": "[removed from Additional file 2: 4717 row-level values]"
+  },
+  "note": "Simplified DuETT-style re-implementation (channel + time embeddings, TransformerEncoder); not the original architecture or input granularity."
+ },
+ "_meta": {
+  "n_train": 4960,
+  "n_val": 708,
+  "n_test": 1418,
+  "n_external": 4717,
+  "temporal_channels": [
+   "uo",
+   "bun",
+   "pot",
+   "ph",
+   "creat",
+   "lactate",
+   "bicarbonate"
+  ],
+  "temporal_steps": [
+   "k1",
+   "k2"
+  ],
+  "static_features": [
+   "admission_age",
+   "gender",
+   "weight",
+   "sofa_24hours",
+   "aki_stage",
+   "aki_stage_creat",
+   "aki_stage_uo",
+   "creat"
+  ],
+  "split_source": "fusion_train_validate.fuse_and_split (same patient-level split as the stacking model)"
+ }
+}

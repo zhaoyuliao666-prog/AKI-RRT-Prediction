@@ -1,0 +1,91 @@
+{
+ "note": "original model rescored; nothing retrained; sensitivity analyses only",
+ "eicu_exact_match_rows_5856_5859": 0,
+ "eicu_esrd": {
+  "train": {
+   "n": 3335,
+   "events": 631,
+   "esrd_585.6_N18.6": 738,
+   "intended_585.6_585.9": 1008,
+   "events_in_esrd": 353
+  },
+  "internal_test": {
+   "n": 930,
+   "events": 134,
+   "esrd_585.6_N18.6": 170,
+   "intended_585.6_585.9": 248,
+   "events_in_esrd": 62,
+   "auc_all": [
+    0.82,
+    0.783,
+    0.8518
+   ],
+   "auc_excl_esrd": [
+    0.8368,
+    0.7922,
+    0.8784
+   ],
+   "auc_excl_intended": [
+    0.8211,
+    0.7714,
+    0.871
+   ],
+   "n_excl_esrd": 760,
+   "events_excl_esrd": 72
+  },
+  "validation": {
+   "n": 452,
+   "events": 81,
+   "esrd_585.6_N18.6": 84,
+   "intended_585.6_585.9": 121,
+   "events_in_esrd": 48
+  },
+  "external": {
+   "n": 4717,
+   "events": 881,
+   "esrd_585.6_N18.6": 1003,
+   "intended_585.6_585.9": 1401,
+   "events_in_esrd": 494,
+   "auc_all": [
+    0.8072,
+    0.7919,
+    0.8221
+   ],
+   "auc_excl_esrd": [
+    0.807,
+    0.7845,
+    0.8289
+   ],
+   "auc_excl_intended": [
+    0.8065,
+    0.7813,
+    0.8298
+   ],
+   "n_excl_esrd": 3714,
+   "events_excl_esrd": 387
+  }
+ },
+ "mimic_inclusion": {
+  "n": 2369,
+  "ventilation_status_stays": {
+   "HFNC": 263,
+   "InvasiveVent": 1803,
+   "None": 8,
+   "NonInvasiveVent": 161,
+   "SupplementalOxygen": 1789,
+   "Tracheostomy": 171
+  },
+  "invasive_or_vasoactive": 2011
+ },
+ "eicu_inclusion": {
+  "n": 9434,
+  "vasoactive_medication": 2321
+ },
+ "eicu_outcome_first_string": {
+  "events": 1727,
+  "matched": 1727,
+  "catheter_shunt_or_access": 118,
+  "for_chronic_renal_failure": 289,
+  "peritoneal": 64
+ }
+}

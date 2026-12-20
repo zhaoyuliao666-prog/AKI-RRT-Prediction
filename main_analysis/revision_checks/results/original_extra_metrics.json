@@ -1,0 +1,209 @@
+{
+ "note": "original model rescored; nothing retrained",
+ "features": 33,
+ "by_split_source": {
+  "train": {
+   "all": {
+    "n": 4960,
+    "events": 972,
+    "auc": [
+     0.9652,
+     0.9608,
+     0.9695
+    ]
+   },
+   "MIMIC": {
+    "n": 1625,
+    "events": 341,
+    "auc": [
+     0.9943,
+     0.9917,
+     0.9964
+    ]
+   },
+   "eICU": {
+    "n": 3335,
+    "events": 631,
+    "auc": [
+     0.9484,
+     0.9409,
+     0.9553
+    ]
+   }
+  },
+  "internal_test": {
+   "all": {
+    "n": 1418,
+    "events": 259,
+    "auc": [
+     0.894,
+     0.8725,
+     0.9142
+    ]
+   },
+   "MIMIC": {
+    "n": 488,
+    "events": 125,
+    "auc": [
+     0.9719,
+     0.9565,
+     0.9846
+    ]
+   },
+   "eICU": {
+    "n": 930,
+    "events": 134,
+    "auc": [
+     0.82,
+     0.7845,
+     0.855
+    ]
+   }
+  },
+  "validation": {
+   "all": {
+    "n": 708,
+    "events": 137,
+    "auc": [
+     0.8695,
+     0.8387,
+     0.8994
+    ]
+   },
+   "MIMIC": {
+    "n": 256,
+    "events": 56,
+    "auc": [
+     0.9346,
+     0.8956,
+     0.9675
+    ]
+   },
+   "eICU": {
+    "n": 452,
+    "events": 81,
+    "auc": [
+     0.8176,
+     0.7724,
+     0.8594
+    ]
+   }
+  },
+  "external": {
+   "all": {
+    "n": 4717,
+    "events": 881,
+    "auc": [
+     0.8072,
+     0.7921,
+     0.8215
+    ]
+   },
+   "eICU": {
+    "n": 4717,
+    "events": 881,
+    "auc": [
+     0.8072,
+     0.7922,
+     0.8224
+    ]
+   }
+  }
+ },
+ "calibration": {
+  "internal_test": {
+   "brier_raw": 0.146,
+   "brier_cal": 0.092,
+   "brier_constant": 0.149,
+   "slope_intercept_raw": [
+    1.272,
+    -1.598
+   ],
+   "slope_intercept_cal": [
+    0.783,
+    -0.343
+   ],
+   "ap": 0.724,
+   "prevalence": 0.183
+  },
+  "external": {
+   "brier_raw": 0.181,
+   "brier_cal": 0.125,
+   "brier_constant": 0.152,
+   "slope_intercept_raw": [
+    1.027,
+    -1.48
+   ],
+   "slope_intercept_cal": [
+    0.635,
+    -0.202
+   ],
+   "ap": 0.486,
+   "prevalence": 0.187
+  }
+ },
+ "hospitals": {
+  "train": 160,
+  "internal_test": 128,
+  "validation": 113,
+  "development": 163,
+  "external": 165,
+  "shared": 157,
+  "external_only_sites": {
+   "hospitals": 8,
+   "n": 13,
+   "events": 1,
+   "auc": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "external_per_hospital_auc": {
+   "hospitals": 36,
+   "median": 0.816,
+   "iqr": [
+    0.787,
+    0.87
+   ]
+  }
+ },
+ "timeline": {
+  "MIMIC": {
+   "n": 2369,
+   "events_a1": 522,
+   "a1_equals_rrt_lt_24h": true,
+   "events_rrt_hours": {
+    "<=0": 227,
+    "0-6": 109,
+    "6-12": 73,
+    "12-24": 113
+   },
+   "events_median_hours": 0.5,
+   "rrt_24_48h_counted_as_nonevent": 152,
+   "events_stage3_by_rrt_only": 276,
+   "nonevents_died_within_24h": 0,
+   "nonevents_icu_discharge_within_24h": 140,
+   "events_with_creat_or_bun_after_rrt_in_k2": 454,
+   "events_with_any_creat_or_bun_in_k2": 510
+  },
+  "eICU": {
+   "n": 9434,
+   "events_a1": 1727,
+   "a1_equals_rrt_lt_24h": true,
+   "events_rrt_hours": {
+    "<=0": 0,
+    "0-6": 850,
+    "6-12": 510,
+    "12-24": 367
+   },
+   "events_median_hours": 6.1,
+   "rrt_24_48h_counted_as_nonevent": 460,
+   "nonevents_died_within_24h": 0,
+   "nonevents_icu_discharge_within_24h": 766,
+   "events_with_creat_or_bun_after_rrt_in_k2": 1268,
+   "events_with_any_creat_or_bun_in_k2": 1482,
+   "offset_check_hours": true
+  }
+ }
+}

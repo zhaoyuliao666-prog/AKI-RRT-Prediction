@@ -1,0 +1,15 @@
+{
+  "tree_baseline_5": {
+    "val_auc": 0.8688688048883377,
+    "test_auc": 0.8926980721631282,
+    "ext_auc": 0.8068960170627982
+  },
+  "with_mlp_6": {
+    "val_auc": 0.8689838546793306,
+    "test_auc": 0.8926014637835173,
+    "ext_auc": 0.8064299739962764
+  },
+  "mlp_standalone_oof_auc_train": 0.8191356476837922,
+  "improved_on_validation": true,
+  "note": "The 5-tree baseline uses one 5-fold out-of-fold pass, as IPWStackingClassifier.fit; values are close to, but need not equal, those of the saved model."
+}

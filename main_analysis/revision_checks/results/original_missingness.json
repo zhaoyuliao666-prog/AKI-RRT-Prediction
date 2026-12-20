@@ -1,0 +1,236 @@
+{
+ "admission_age": {
+  "MIMIC": {
+   "missing": 0.0,
+   "zero": 0.0
+  },
+  "eICU": {
+   "missing": 0.0,
+   "zero": 0.0
+  }
+ },
+ "gender": {
+  "MIMIC": {
+   "missing": 0.0,
+   "zero": 0.0
+  },
+  "eICU": {
+   "missing": 0.0,
+   "zero": 0.0
+  }
+ },
+ "weight": {
+  "MIMIC": {
+   "missing": 17.8,
+   "zero": 17.8
+  },
+  "eICU": {
+   "missing": 3.8,
+   "zero": 3.8
+  }
+ },
+ "sofa_24hours": {
+  "MIMIC": {
+   "missing": 0.0,
+   "zero": 0.0
+  },
+  "eICU": {
+   "missing": 0.0,
+   "zero": 0.0
+  }
+ },
+ "aki_stage": {
+  "MIMIC": {
+   "missing": 0.0,
+   "zero": 0.0
+  },
+  "eICU": {
+   "missing": 0.0,
+   "zero": 0.0
+  }
+ },
+ "aki_stage_creat": {
+  "MIMIC": {
+   "missing": 11.9,
+   "zero": 11.9
+  },
+  "eICU": {
+   "missing": 0.0,
+   "zero": 0.0
+  }
+ },
+ "aki_stage_uo": {
+  "MIMIC": {
+   "missing": 100.0,
+   "zero": 100.0
+  },
+  "eICU": {
+   "missing": 0.0,
+   "zero": 0.0
+  }
+ },
+ "creat": {
+  "MIMIC": {
+   "missing": 11.9,
+   "zero": 11.9
+  },
+  "eICU": {
+   "missing": 0.0,
+   "zero": 0.0
+  }
+ },
+ "uo_rt_6hr": {
+  "MIMIC": {
+   "missing": 100.0,
+   "zero": 100.0
+  },
+  "eICU": {
+   "missing": 77.3,
+   "zero": 77.3
+  }
+ },
+ "uo_rt_12hr": {
+  "MIMIC": {
+   "missing": 100.0,
+   "zero": 100.0
+  },
+  "eICU": {
+   "missing": 71.8,
+   "zero": 71.8
+  }
+ },
+ "uo_rt_24hr": {
+  "MIMIC": {
+   "missing": 2.6,
+   "zero": 2.6
+  },
+  "eICU": {
+   "missing": 68.0,
+   "zero": 68.0
+  }
+ },
+ "uo_k1": {
+  "MIMIC": {
+   "missing": 2.7,
+   "zero": 2.7
+  },
+  "eICU": {
+   "missing": 63.2,
+   "zero": 63.2
+  }
+ },
+ "bun_k1": {
+  "MIMIC": {
+   "missing": 0.2,
+   "zero": 0.2
+  },
+  "eICU": {
+   "missing": 0.7,
+   "zero": 0.7
+  }
+ },
+ "pot_k1": {
+  "MIMIC": {
+   "missing": 0.2,
+   "zero": 0.2
+  },
+  "eICU": {
+   "missing": 1.0,
+   "zero": 1.0
+  }
+ },
+ "ph_k1": {
+  "MIMIC": {
+   "missing": 10.3,
+   "zero": 10.3
+  },
+  "eICU": {
+   "missing": 71.0,
+   "zero": 71.0
+  }
+ },
+ "creat_k1": {
+  "MIMIC": {
+   "missing": 0.2,
+   "zero": 0.2
+  },
+  "eICU": {
+   "missing": 0.0,
+   "zero": 0.0
+  }
+ },
+ "uo_k2": {
+  "MIMIC": {
+   "missing": 9.8,
+   "zero": 9.8
+  },
+  "eICU": {
+   "missing": 35.6,
+   "zero": 35.6
+  }
+ },
+ "bun_k2": {
+  "MIMIC": {
+   "missing": 6.5,
+   "zero": 0.1
+  },
+  "eICU": {
+   "missing": 21.0,
+   "zero": 0.1
+  }
+ },
+ "pot_k2": {
+  "MIMIC": {
+   "missing": 6.5,
+   "zero": 0.2
+  },
+  "eICU": {
+   "missing": 19.1,
+   "zero": 0.2
+  }
+ },
+ "ph_k2": {
+  "MIMIC": {
+   "missing": 24.4,
+   "zero": 6.8
+  },
+  "eICU": {
+   "missing": 60.2,
+   "zero": 47.5
+  }
+ },
+ "creat_k2": {
+  "MIMIC": {
+   "missing": 7.6,
+   "zero": 7.6
+  },
+  "eICU": {
+   "missing": 20.1,
+   "zero": 20.1
+  }
+ },
+ "lactate_k2": {
+  "MIMIC": {
+   "missing": 31.8,
+   "zero": 0.0
+  },
+  "eICU": {
+   "missing": 68.3,
+   "zero": 0.0
+  }
+ },
+ "bicarbonate_k2": {
+  "MIMIC": {
+   "missing": 97.5,
+   "zero": 0.0
+  },
+  "eICU": {
+   "missing": 20.6,
+   "zero": 0.0
+  }
+ },
+ "n": {
+  "MIMIC": 2369,
+  "eICU": 9434
+ }
+}

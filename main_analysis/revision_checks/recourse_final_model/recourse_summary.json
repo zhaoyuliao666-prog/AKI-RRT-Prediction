@@ -1,0 +1,22 @@
+{
+  "source": "actionable_recourse_rerun.py with the final model scripts/fusion_results/fusion_stacking.pkl",
+  "threshold": 0.59,
+  "n_high_risk_total": 368,
+  "n_sampled": 100,
+  "n_feasible": 40,
+  "feasible_rate": 0.4,
+  "median_n_features_changed": 1.0,
+  "feature_change_frequency": {
+    "uo_k2": 0.825,
+    "bicarbonate_k2": 0.05,
+    "pot_k2": 0.35,
+    "ph_k2": 0.025,
+    "lactate_k2": 0.075
+  },
+  "n_features_changed_iqr": [
+    1.0,
+    2.0
+  ],
+  "median_baseline_risk_feasible": 0.7314121725512397,
+  "median_baseline_risk_infeasible": 0.9139914131262981
+}

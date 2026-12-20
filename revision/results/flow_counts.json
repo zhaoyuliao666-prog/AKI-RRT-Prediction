@@ -1,0 +1,61 @@
+{
+  "eICU": [
+    {
+      "step": "ICU stays in eICU-CRD",
+      "n": 200859,
+      "note": ""
+    },
+    {
+      "step": "Adults (>=18 y)",
+      "n": 200234,
+      "note": ""
+    },
+    {
+      "step": "KDIGO stage 3 (serum creatinine) from 6 h before ICU admission to ICU discharge",
+      "n": 6242,
+      "note": ""
+    },
+    {
+      "step": "Excluding ESRD or chronic dialysis",
+      "n": 4438,
+      "note": "ICD-9/10 585.6/N18.6, past history of dialysis, chronic dialysis"
+    },
+    {
+      "step": "Hospitals documenting treatments in >=50% of ICU stays",
+      "n": 3788,
+      "note": "170 of 208 hospitals"
+    },
+    {
+      "step": "One eligible ICU stay per patient",
+      "n": 3661,
+      "note": ""
+    }
+  ],
+  "MIMIC-IV": [
+    {
+      "step": "ICU stays in MIMIC-IV",
+      "n": 94458,
+      "note": ""
+    },
+    {
+      "step": "Adults (>=18 y)",
+      "n": 94458,
+      "note": ""
+    },
+    {
+      "step": "KDIGO stage 3 (serum creatinine) from 6 h before ICU admission to ICU discharge",
+      "n": 6058,
+      "note": ""
+    },
+    {
+      "step": "Excluding ESRD or dialysis dependence",
+      "n": 4188,
+      "note": "Index or earlier admission codes"
+    },
+    {
+      "step": "First eligible ICU stay per patient",
+      "n": 3852,
+      "note": ""
+    }
+  ]
+}

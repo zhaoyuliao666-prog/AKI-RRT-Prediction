@@ -1,0 +1,735 @@
+{
+  "threshold": 0.35000000000000003,
+  "bootstrap_ci": {
+    "internal_test": {
+      "AUC": {
+        "point": 0.8940306015370727,
+        "ci_lower": 0.8744804715382856,
+        "ci_upper": 0.9139822353417527,
+        "n_valid_bootstrap": 1000
+      },
+      "Accuracy": {
+        "point": 0.7143864598025388,
+        "ci_lower": 0.692524682651622,
+        "ci_upper": 0.7383638928067701,
+        "n_valid_bootstrap": 1000
+      },
+      "Sensitivity": {
+        "point": 0.9073359073359073,
+        "ci_lower": 0.8702212499224229,
+        "ci_upper": 0.9390696587190276,
+        "n_valid_bootstrap": 1000
+      },
+      "Specificity": {
+        "point": 0.6712683347713546,
+        "ci_lower": 0.6457784576848203,
+        "ci_upper": 0.6987993496477258,
+        "n_valid_bootstrap": 1000
+      },
+      "F1": {
+        "point": 0.5371428571428571,
+        "ci_lower": 0.49766215400438224,
+        "ci_upper": 0.5756898109535724,
+        "n_valid_bootstrap": 1000
+      },
+      "NPV": {
+        "point": 0.970074812967581,
+        "ci_lower": 0.9574433679227107,
+        "ci_upper": 0.9807240500463391,
+        "n_valid_bootstrap": 1000
+      }
+    },
+    "external_validation": {
+      "AUC": {
+        "point": 0.8071925092232142,
+        "ci_lower": 0.7920605638605795,
+        "ci_upper": 0.822332659877515,
+        "n_valid_bootstrap": 1000
+      },
+      "Accuracy": {
+        "point": 0.6315454738181048,
+        "ci_lower": 0.6177602289590842,
+        "ci_upper": 0.6463907144371422,
+        "n_valid_bootstrap": 1000
+      },
+      "Sensitivity": {
+        "point": 0.8649262202043133,
+        "ci_lower": 0.8422862205393334,
+        "ci_upper": 0.8866626875829168,
+        "n_valid_bootstrap": 1000
+      },
+      "Specificity": {
+        "point": 0.5779457768508863,
+        "ci_lower": 0.5617644673290396,
+        "ci_upper": 0.5935037215761819,
+        "n_valid_bootstrap": 1000
+      },
+      "F1": {
+        "point": 0.46719803801348864,
+        "ci_lower": 0.443752391831244,
+        "ci_upper": 0.4875813166869095,
+        "n_valid_bootstrap": 1000
+      },
+      "NPV": {
+        "point": 0.9490582191780822,
+        "ci_lower": 0.9401169822633542,
+        "ci_upper": 0.9579459978081262,
+        "n_valid_bootstrap": 1000
+      }
+    }
+  },
+  "subgroup_analysis": {
+    "internal_test": [
+      {
+        "Subgroup": "All",
+        "N": 1418,
+        "Positive rate": "18.3%",
+        "AUC": 0.8940306015370727,
+        "Sensitivity": 0.9073359073359073,
+        "Specificity": 0.6712683347713546,
+        "Accuracy": 0.7143864598025388,
+        "F1": 0.5371428571428571
+      },
+      {
+        "Subgroup": "Age 18-45",
+        "N": 188,
+        "Positive rate": "25.5%",
+        "AUC": 0.9461309523809524,
+        "Sensitivity": 0.9791666666666666,
+        "Specificity": 0.6357142857142857,
+        "Accuracy": 0.723404255319149,
+        "F1": 0.6438356164383562
+      },
+      {
+        "Subgroup": "Age 45-65",
+        "N": 580,
+        "Positive rate": "17.6%",
+        "AUC": 0.8719132004266142,
+        "Sensitivity": 0.9215686274509803,
+        "Specificity": 0.6276150627615062,
+        "Accuracy": 0.6793103448275862,
+        "F1": 0.5026737967914439
+      },
+      {
+        "Subgroup": "Age 65-80",
+        "N": 477,
+        "Positive rate": "18.0%",
+        "AUC": 0.8687920061856896,
+        "Sensitivity": 0.8604651162790697,
+        "Specificity": 0.6751918158567775,
+        "Accuracy": 0.7085953878406709,
+        "F1": 0.5156794425087108
+      },
+      {
+        "Subgroup": "Age >=80",
+        "N": 173,
+        "Positive rate": "13.3%",
+        "AUC": 0.9518840579710144,
+        "Sensitivity": 0.8695652173913043,
+        "Specificity": 0.8333333333333334,
+        "Accuracy": 0.838150289017341,
+        "F1": 0.5882352941176471
+      },
+      {
+        "Subgroup": "Female",
+        "N": 605,
+        "Positive rate": "19.8%",
+        "AUC": 0.9124570446735395,
+        "Sensitivity": 0.9333333333333333,
+        "Specificity": 0.6824742268041237,
+        "Accuracy": 0.7322314049586777,
+        "F1": 0.5803108808290155
+      },
+      {
+        "Subgroup": "Male",
+        "N": 813,
+        "Positive rate": "17.1%",
+        "AUC": 0.8784236705591018,
+        "Sensitivity": 0.8848920863309353,
+        "Specificity": 0.6632047477744807,
+        "Accuracy": 0.7011070110701108,
+        "F1": 0.5030674846625767
+      },
+      {
+        "Subgroup": "SOFA 0-5 (mild)",
+        "N": 288,
+        "Positive rate": "10.1%",
+        "AUC": 0.8909599254426841,
+        "Sensitivity": 0.896551724137931,
+        "Specificity": 0.7297297297297297,
+        "Accuracy": 0.7465277777777778,
+        "F1": 0.416
+      },
+      {
+        "Subgroup": "SOFA 5-10 (moderate)",
+        "N": 498,
+        "Positive rate": "18.9%",
+        "AUC": 0.8936696861175479,
+        "Sensitivity": 0.925531914893617,
+        "Specificity": 0.6658415841584159,
+        "Accuracy": 0.714859437751004,
+        "F1": 0.5506329113924051
+      },
+      {
+        "Subgroup": "SOFA >=10 (severe)",
+        "N": 632,
+        "Positive rate": "21.5%",
+        "AUC": 0.8888608870967741,
+        "Sensitivity": 0.8970588235294118,
+        "Specificity": 0.6451612903225806,
+        "Accuracy": 0.6993670886075949,
+        "F1": 0.5622119815668203
+      },
+      {
+        "Subgroup": "AKI Stage 3",
+        "N": 1341,
+        "Positive rate": "13.7%",
+        "AUC": 0.8522462515501108,
+        "Sensitivity": 0.8695652173913043,
+        "Specificity": 0.672428694900605,
+        "Accuracy": 0.6994780014914244,
+        "F1": 0.4426002766251729
+      },
+      {
+        "Subgroup": "Oliguria (<0.5)",
+        "N": 873,
+        "Positive rate": "20.5%",
+        "AUC": 0.8648753079065574,
+        "Sensitivity": 0.9217877094972067,
+        "Specificity": 0.5835734870317003,
+        "Accuracy": 0.6529209621993127,
+        "F1": 0.5213270142180095
+      },
+      {
+        "Subgroup": "Normal urine output (>=0.5)",
+        "N": 545,
+        "Positive rate": "14.7%",
+        "AUC": 0.9293548387096774,
+        "Sensitivity": 0.875,
+        "Specificity": 0.8021505376344086,
+        "Accuracy": 0.8128440366972477,
+        "F1": 0.5785123966942148
+      },
+      {
+        "Subgroup": "Acidosis (pH<7.2)",
+        "N": 496,
+        "Positive rate": "13.1%",
+        "AUC": 0.7986078886310906,
+        "Sensitivity": 0.8307692307692308,
+        "Specificity": 0.617169373549884,
+        "Accuracy": 0.6451612903225806,
+        "F1": 0.38028169014084506
+      },
+      {
+        "Subgroup": "Normal pH (>=7.2)",
+        "N": 922,
+        "Positive rate": "21.0%",
+        "AUC": 0.9236716891356067,
+        "Sensitivity": 0.9329896907216495,
+        "Specificity": 0.7032967032967034,
+        "Accuracy": 0.7516268980477223,
+        "F1": 0.6125211505922166
+      },
+      {
+        "Subgroup": "Creatinine <2",
+        "N": 464,
+        "Positive rate": "16.4%",
+        "AUC": 0.9513361367335864,
+        "Sensitivity": 0.9078947368421053,
+        "Specificity": 0.8530927835051546,
+        "Accuracy": 0.8620689655172413,
+        "F1": 0.6831683168316832
+      },
+      {
+        "Subgroup": "Creatinine 2-4",
+        "N": 378,
+        "Positive rate": "20.1%",
+        "AUC": 0.9311171139769955,
+        "Sensitivity": 0.9210526315789473,
+        "Specificity": 0.695364238410596,
+        "Accuracy": 0.7407407407407407,
+        "F1": 0.5882352941176471
+      },
+      {
+        "Subgroup": "Creatinine >=4",
+        "N": 576,
+        "Positive rate": "18.6%",
+        "AUC": 0.806627742462587,
+        "Sensitivity": 0.897196261682243,
+        "Specificity": 0.5053304904051172,
+        "Accuracy": 0.578125,
+        "F1": 0.4413793103448276
+      }
+    ],
+    "external_validation": [
+      {
+        "Subgroup": "All",
+        "N": 4717,
+        "Positive rate": "18.7%",
+        "AUC": 0.8071925092232142,
+        "Sensitivity": 0.8649262202043133,
+        "Specificity": 0.5779457768508863,
+        "Accuracy": 0.6315454738181048,
+        "F1": 0.46719803801348864
+      },
+      {
+        "Subgroup": "Age 18-45",
+        "N": 608,
+        "Positive rate": "25.8%",
+        "AUC": 0.782253167059754,
+        "Sensitivity": 0.8598726114649682,
+        "Specificity": 0.5676274944567627,
+        "Accuracy": 0.6430921052631579,
+        "F1": 0.5544147843942505
+      },
+      {
+        "Subgroup": "Age 45-65",
+        "N": 1936,
+        "Positive rate": "18.3%",
+        "AUC": 0.8108275204675236,
+        "Sensitivity": 0.8845070422535212,
+        "Specificity": 0.5294117647058824,
+        "Accuracy": 0.5945247933884298,
+        "F1": 0.4444444444444444
+      },
+      {
+        "Subgroup": "Age 65-80",
+        "N": 1599,
+        "Positive rate": "18.8%",
+        "AUC": 0.8067359507313318,
+        "Sensitivity": 0.86,
+        "Specificity": 0.5973826020015397,
+        "Accuracy": 0.6466541588492808,
+        "F1": 0.47733580018501387
+      },
+      {
+        "Subgroup": "Age >=80",
+        "N": 574,
+        "Positive rate": "12.0%",
+        "AUC": 0.8147797388434495,
+        "Sensitivity": 0.7971014492753623,
+        "Specificity": 0.689108910891089,
+        "Accuracy": 0.7020905923344948,
+        "F1": 0.3914590747330961
+      },
+      {
+        "Subgroup": "Female",
+        "N": 1954,
+        "Positive rate": "17.7%",
+        "AUC": 0.8121674862680817,
+        "Sensitivity": 0.8728323699421965,
+        "Specificity": 0.5907960199004975,
+        "Accuracy": 0.6407369498464688,
+        "F1": 0.46248085758039814
+      },
+      {
+        "Subgroup": "Male",
+        "N": 2763,
+        "Positive rate": "19.4%",
+        "AUC": 0.803586469571637,
+        "Sensitivity": 0.8598130841121495,
+        "Specificity": 0.5686714542190305,
+        "Accuracy": 0.6250452406804198,
+        "F1": 0.4703476482617587
+      },
+      {
+        "Subgroup": "SOFA 0-5 (mild)",
+        "N": 935,
+        "Positive rate": "17.5%",
+        "AUC": 0.8362199867134857,
+        "Sensitivity": 0.8780487804878049,
+        "Specificity": 0.6147859922178989,
+        "Accuracy": 0.6609625668449198,
+        "F1": 0.47603305785123967
+      },
+      {
+        "Subgroup": "SOFA 5-10 (moderate)",
+        "N": 1651,
+        "Positive rate": "20.9%",
+        "AUC": 0.796364604833877,
+        "Sensitivity": 0.8724637681159421,
+        "Specificity": 0.555895865237366,
+        "Accuracy": 0.6220472440944882,
+        "F1": 0.4910277324632953
+      },
+      {
+        "Subgroup": "SOFA >=10 (severe)",
+        "N": 2131,
+        "Positive rate": "17.5%",
+        "AUC": 0.8008338070873603,
+        "Sensitivity": 0.8521505376344086,
+        "Specificity": 0.5781694144400228,
+        "Accuracy": 0.6259971844204599,
+        "F1": 0.44304682040531096
+      },
+      {
+        "Subgroup": "AKI Stage 3",
+        "N": 4717,
+        "Positive rate": "18.7%",
+        "AUC": 0.8071925092232142,
+        "Sensitivity": 0.8649262202043133,
+        "Specificity": 0.5779457768508863,
+        "Accuracy": 0.6315454738181048,
+        "F1": 0.46719803801348864
+      },
+      {
+        "Subgroup": "Oliguria (<0.5)",
+        "N": 3575,
+        "Positive rate": "21.0%",
+        "AUC": 0.7970907374631269,
+        "Sensitivity": 0.8933333333333333,
+        "Specificity": 0.5171681415929203,
+        "Accuracy": 0.5960839160839161,
+        "F1": 0.4813218390804598
+      },
+      {
+        "Subgroup": "Normal urine output (>=0.5)",
+        "N": 1142,
+        "Positive rate": "11.5%",
+        "AUC": 0.8066761803369048,
+        "Sensitivity": 0.7022900763358778,
+        "Specificity": 0.7477744807121661,
+        "Accuracy": 0.7425569176882661,
+        "F1": 0.38493723849372385
+      },
+      {
+        "Subgroup": "Acidosis (pH<7.2)",
+        "N": 2347,
+        "Positive rate": "18.7%",
+        "AUC": 0.7911801645630674,
+        "Sensitivity": 0.8542141230068337,
+        "Specificity": 0.5791404612159329,
+        "Accuracy": 0.6305922454196847,
+        "F1": 0.46382189239332094
+      },
+      {
+        "Subgroup": "Normal pH (>=7.2)",
+        "N": 2370,
+        "Positive rate": "18.6%",
+        "AUC": 0.8232794633972326,
+        "Sensitivity": 0.8755656108597285,
+        "Specificity": 0.5767634854771784,
+        "Accuracy": 0.6324894514767933,
+        "F1": 0.470516717325228
+      },
+      {
+        "Subgroup": "Creatinine <2",
+        "N": 1346,
+        "Positive rate": "11.3%",
+        "AUC": 0.8459898175085956,
+        "Sensitivity": 0.7631578947368421,
+        "Specificity": 0.7546063651591289,
+        "Accuracy": 0.7555720653789004,
+        "F1": 0.41354723707664887
+      },
+      {
+        "Subgroup": "Creatinine 2-4",
+        "N": 991,
+        "Positive rate": "15.5%",
+        "AUC": 0.8096401806079226,
+        "Sensitivity": 0.8506493506493507,
+        "Specificity": 0.5890083632019116,
+        "Accuracy": 0.6296670030272452,
+        "F1": 0.4165341812400636
+      },
+      {
+        "Subgroup": "Creatinine >=4",
+        "N": 2380,
+        "Positive rate": "24.2%",
+        "AUC": 0.7699520655184873,
+        "Sensitivity": 0.8956521739130435,
+        "Specificity": 0.45595567867036013,
+        "Accuracy": 0.5621848739495798,
+        "F1": 0.4971042471042471
+      }
+    ]
+  },
+  "feature_perturbation": [
+    {
+      "feature": "aki_stage_creat",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8805454042727555,
+      "auc_drop": 0.013485197264317184,
+      "auc_drop_pct": 1.5083596960923482,
+      "impact": "HIGH"
+    },
+    {
+      "feature": "renal_deterioration",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8828040415615912,
+      "auc_drop": 0.011226559975481498,
+      "auc_drop_pct": 1.2557243517369654,
+      "impact": "HIGH"
+    },
+    {
+      "feature": "ph_change",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8894833450484875,
+      "auc_drop": 0.004547256488585227,
+      "auc_drop_pct": 0.5086242552287699,
+      "impact": "LOW"
+    },
+    {
+      "feature": "pot_k1",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8897964894513644,
+      "auc_drop": 0.004234112085708341,
+      "auc_drop_pct": 0.4735981160408597,
+      "impact": "LOW"
+    },
+    {
+      "feature": "uo_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8898964291544103,
+      "auc_drop": 0.004134172382662449,
+      "auc_drop_pct": 0.46241956098087966,
+      "impact": "LOW"
+    },
+    {
+      "feature": "weight",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.890043007385544,
+      "auc_drop": 0.003987594151528717,
+      "auc_drop_pct": 0.44602434689293613,
+      "impact": "LOW"
+    },
+    {
+      "feature": "bun_k1",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8908391936864758,
+      "auc_drop": 0.0031914078505969057,
+      "auc_drop_pct": 0.3569685249151472,
+      "impact": "LOW"
+    },
+    {
+      "feature": "acidosis_severity",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8909291394192171,
+      "auc_drop": 0.003101462117855558,
+      "auc_drop_pct": 0.34690782536116016,
+      "impact": "LOW"
+    },
+    {
+      "feature": "lactate_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8915087896968829,
+      "auc_drop": 0.002521811840189847,
+      "auc_drop_pct": 0.282072206013328,
+      "impact": "LOW"
+    },
+    {
+      "feature": "uo_rt_24hr",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8915887414593198,
+      "auc_drop": 0.002441860077752933,
+      "auc_drop_pct": 0.27312936196532156,
+      "impact": "LOW"
+    },
+    {
+      "feature": "sofa_24hours",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8917952835122809,
+      "auc_drop": 0.0022353180247918214,
+      "auc_drop_pct": 0.2500270148414075,
+      "impact": "LOW"
+    },
+    {
+      "feature": "egfr_decline_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.892035138799591,
+      "auc_drop": 0.0019954627374817457,
+      "auc_drop_pct": 0.22319848269746279,
+      "impact": "LOW"
+    },
+    {
+      "feature": "bun_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.892201704971334,
+      "auc_drop": 0.0018288965657387024,
+      "auc_drop_pct": 0.20456755759750844,
+      "impact": "LOW"
+    },
+    {
+      "feature": "creat_k1",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.892201704971334,
+      "auc_drop": 0.0018288965657387024,
+      "auc_drop_pct": 0.20456755759750844,
+      "impact": "LOW"
+    },
+    {
+      "feature": "bicarbonate_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.892681415545954,
+      "auc_drop": 0.0013491859911186621,
+      "auc_drop_pct": 0.15091049330963147,
+      "impact": "LOW"
+    },
+    {
+      "feature": "ph_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8927447106912163,
+      "auc_drop": 0.0012858908458563967,
+      "auc_drop_pct": 0.143830741771659,
+      "impact": "LOW"
+    },
+    {
+      "feature": "uo_change",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8927613673083906,
+      "auc_drop": 0.0012692342286820812,
+      "auc_drop_pct": 0.14196764926166233,
+      "impact": "LOW"
+    },
+    {
+      "feature": "egfr_k1",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8927880178958695,
+      "auc_drop": 0.001242583641203221,
+      "auc_drop_pct": 0.1389867012456726,
+      "impact": "LOW"
+    },
+    {
+      "feature": "bun_creat_ratio_k1",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8929412587738732,
+      "auc_drop": 0.0010893427631994967,
+      "auc_drop_pct": 0.12184625015370071,
+      "impact": "LOW"
+    },
+    {
+      "feature": "ph_k1",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8932477405298804,
+      "auc_drop": 0.0007828610071922704,
+      "auc_drop_pct": 0.08756534796978171,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "creat_uo_interaction",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8935342343452783,
+      "auc_drop": 0.0004963671917943557,
+      "auc_drop_pct": 0.05552015679787365,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "complication_score_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8937507703685443,
+      "auc_drop": 0.0002798311685283661,
+      "auc_drop_pct": 0.031299954167929266,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "admission_age",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8938140655138067,
+      "auc_drop": 0.00021653602326598964,
+      "auc_drop_pct": 0.02422020262994438,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "uo_rt_12hr",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8939206678637222,
+      "auc_drop": 0.00010993367335054849,
+      "auc_drop_pct": 0.012296410565985518,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "sofa_creat_interaction",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8942971074118614,
+      "auc_drop": -0.0002665058747887139,
+      "auc_drop_pct": -0.029809480159909574,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "aki_stage_uo",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.894380390497733,
+      "auc_drop": -0.0003497889606602911,
+      "auc_drop_pct": -0.03912494270989295,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "pot_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8947568300458724,
+      "auc_drop": -0.0007262285087996645,
+      "auc_drop_pct": -0.08123083343580047,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "egfr_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8948067998973952,
+      "auc_drop": -0.0007761983603224998,
+      "auc_drop_pct": -0.08682011096577807,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "creat_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.894883420336397,
+      "auc_drop": -0.0008528187993243064,
+      "auc_drop_pct": -0.09539033651175782,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "creat",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8952531972376666,
+      "auc_drop": -0.0012225957005939092,
+      "auc_drop_pct": -0.1367509902336617,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "uo_k1",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8954697332609325,
+      "auc_drop": -0.0014391317238597878,
+      "auc_drop_pct": -0.16097119286359365,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "uo_rt_6hr",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8960327269214241,
+      "auc_drop": -0.0020021253843514053,
+      "auc_drop_pct": -0.223943719701454,
+      "impact": "MINIMAL"
+    },
+    {
+      "feature": "bun_creat_ratio_k2",
+      "base_auc": 0.8940306015370727,
+      "perturbed_auc": 0.8982480570056066,
+      "auc_drop": -0.004217455468533915,
+      "auc_drop_pct": -0.47173502353085056,
+      "impact": "MINIMAL"
+    }
+  ],
+  "stability": {
+    "internal_test": {
+      "n_repeats": 20,
+      "subsample_ratio": 0.8,
+      "mean_auc": 0.8933988525627423,
+      "std_auc": 0.005100902389936529,
+      "min_auc": 0.8828795715298381,
+      "max_auc": 0.9023339565716229,
+      "range_auc": 0.01945438504178476,
+      "cv_coefficient": 0.00570954660989818
+    },
+    "external_validation": {
+      "n_repeats": 20,
+      "subsample_ratio": 0.8,
+      "mean_auc": 0.807315797421834,
+      "std_auc": 0.003418188842232525,
+      "min_auc": 0.7983459120252049,
+      "max_auc": 0.8111897962404885,
+      "range_auc": 0.012843884215283596,
+      "cv_coefficient": 0.004234017039117187
+    }
+  }
+}

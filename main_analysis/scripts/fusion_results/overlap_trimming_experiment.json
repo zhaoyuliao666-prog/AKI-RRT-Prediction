@@ -1,0 +1,17 @@
+{
+  "n_trimmed_out_of_overlap": 575,
+  "n_train": 4960,
+  "results": {
+    "clipping_current": {
+      "val_auc": 0.8688688048883377,
+      "test_auc": 0.8926980721631282,
+      "ext_auc": 0.8068960170627982
+    },
+    "overlap_trimming": {
+      "val_auc": 0.8695335370140744,
+      "test_auc": 0.8940306015370727,
+      "ext_auc": 0.8071925092232142
+    }
+  },
+  "improved_on_validation": true
+}

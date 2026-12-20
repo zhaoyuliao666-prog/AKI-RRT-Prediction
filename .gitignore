@@ -1,0 +1,13 @@
+# Patient-level data, models and predictions stay local (PhysioNet data use agreement)
+data/
+*.csv
+!main_analysis/revision_checks/competing_risk/finegray_results.csv
+*.pkl
+*.pt
+*.npz
+*_local_only*
+actionable_recourse_results.json
+results_a1/*.pkl
+__pycache__/
+catboost_info/
+.pytest_cache/

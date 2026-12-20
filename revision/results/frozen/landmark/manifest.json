@@ -1,0 +1,67 @@
+{
+  "frozen_at": "2026-12-17T03:58:05.668554+00:00",
+  "design": "landmark",
+  "internal_sha256": "a7b147308a46a0591fbe5b37452a7885587fdf46f9142fefe742c354fd341f26",
+  "threshold_raw_scale": 0.41544498485654474,
+  "platt": {
+    "intercept": -1.4635361595608336,
+    "slope": 1.436061184270811
+  },
+  "features": [
+    "age",
+    "male",
+    "weight",
+    "hours_icu_to_t0",
+    "mv",
+    "vaso",
+    "creat_k1",
+    "bun_k1",
+    "pot_k1",
+    "ph_k1",
+    "bicarb_k1",
+    "lactate_k1",
+    "uo_k1",
+    "creat_k2",
+    "bun_k2",
+    "pot_k2",
+    "ph_k2",
+    "bicarb_k2",
+    "lactate_k2",
+    "uo_k2",
+    "creat_change",
+    "bun_change",
+    "pot_change",
+    "ph_change",
+    "bicarb_change",
+    "uo_change",
+    "bun_creat_ratio_k2"
+  ],
+  "development": {
+    "source": "MIMIC-IV",
+    "n": 1839,
+    "events": 286
+  },
+  "sha256": {
+    "data/mimic_cohort.csv": "ace3fc30c5ee70b12e158e40d9a84556d8d44b456343f50271e48c6173f5181e",
+    "data/eicu_cohort.csv": "93e15fc1d5312339f049c2bb62e5865f1d999606617148d39d228a391a37e1d4",
+    "cohort_common.py": "09588e297b7a2691226ddc6f7338017f340a3609414cae475257fba1553cce7c",
+    "cohort_mimic.py": "f8c034e95c1287a7113261e48064b889346a3cd1bbc664ba331b4c6fdbf852c5",
+    "cohort_eicu.py": "9e9118c6a5545d3cfb95629da9079c0cae1f14372b8ed8cf190af5054b4c39b1",
+    "common.py": "ad79cf06fb85ea90cc105154ca1e457d75971ab295f04c7eb6b1c92056131cc1",
+    "model.py": "5339da56acc3302a022271558d663be7bdc8451a1ab60462ac986a486f5a30e1",
+    "metrics.py": "0e481d2466b4678e17855778d2630d90f682e24e67eeaa121cc8e875f5bdb2bd",
+    "run_main.py": "67819ebfcf3b93760af34e264b254fbe2c79948d7603ce794e9b4134bd29eb64",
+    "db.py": "eeba053b5e24e3ac9c331ffd58dcb4cad9986efa595cd28e5b2c0f564faf7eb9"
+  },
+  "sha256_as_run": {
+    "cohort_common.py": "690cac1ef348f07677143f22f03b3f4318f87e57a4503415acc3887bd9789399",
+    "cohort_mimic.py": "ce783995b39d5bc88f349b1310d8818b2085023e1a49af0a74b3a244aba7207b",
+    "cohort_eicu.py": "8b9d3cd85c7dfc7cecfce6fc453411eabd5fb08102e99a64da94aac10e9c4ff6",
+    "common.py": "2e0c3bb9c316515da26819cfa49dc95a3e2602d83e97f0eedfa0dc3d7dda1b1d",
+    "model.py": "41a8bcba4b679869ccdc575dfe58c1a4961ac4f63546d2ee08165ace120875ab",
+    "metrics.py": "ca24ef3e22a621c84123a7bd5c703bc087e70cfa8a5334af9abfd7789fcf99c4",
+    "run_main.py": "64cc61184dcb51b1f7f01e18d4b4af0d2a17e955f8941342763649fc0e68f823",
+    "db.py": "dc5c0923a55e061863d0912fb64628d0ac632a906c4ef015688c31053bfe5880"
+  },
+  "model_sha256": "17475b5435091bc8644c63f379fa5d12927a49d5c9aa9bb68ff9eeda664b96b2"
+}

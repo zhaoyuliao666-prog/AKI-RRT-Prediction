@@ -1,0 +1,45 @@
+{
+  "overlap": {
+    "patients": 1580,
+    "hospitals": 137,
+    "dev_stays": 502,
+    "original_stays": 1013,
+    "dev_hospitals": 124
+  },
+  "outside_original_development_hospitals": {
+    "patients": 22,
+    "events": 2,
+    "hospitals": 13,
+    "mean_risk": 0.1436622652833848,
+    "auc_ci": null
+  },
+  "outside_all_original_hospitals": {
+    "patients": 17,
+    "events": 1,
+    "hospitals": 11,
+    "mean_risk": 0.1445954489283023,
+    "auc_ci": null
+  },
+  "stays_absent_from_original_development": {
+    "patients": 1078,
+    "events": 89,
+    "hospitals": 127,
+    "mean_risk": 0.13923098226138342,
+    "auc_ci": [
+      0.7309392076890742,
+      0.6836189881123909,
+      0.7782594272657575
+    ]
+  },
+  "stays_absent_from_original_cohort": {
+    "patients": 567,
+    "events": 31,
+    "hospitals": 114,
+    "mean_risk": 0.12541409147768795,
+    "auc_ci": [
+      0.741574386133847,
+      0.6681501236764278,
+      0.8149986485912661
+    ]
+  }
+}

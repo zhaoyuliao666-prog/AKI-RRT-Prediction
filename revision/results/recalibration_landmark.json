@@ -1,0 +1,33 @@
+{
+  "union_outcome": {
+    "n": 1580,
+    "events": 215,
+    "auc": 0.7095936621518018,
+    "auc_ci": [
+      0.6743648760671593,
+      0.7448224482364442
+    ]
+  },
+  "local_recalibration": {
+    "fit_hospitals": 69,
+    "test_hospitals": 68,
+    "test_n": 757,
+    "test_events": 70,
+    "local_params": {
+      "intercept": -2.0036431562213544,
+      "slope": 0.9615591727355834
+    },
+    "development_platt": {
+      "brier": 0.0917357376278356,
+      "cal_slope": 0.6009138504760101,
+      "cal_intercept": -0.6265586142269458,
+      "oe_ratio": 0.6168413005566195
+    },
+    "local_platt": {
+      "brier": 0.08141441461159558,
+      "cal_slope": 0.8974476872850894,
+      "cal_intercept": -0.05509570494444051,
+      "oe_ratio": 0.9536741205116185
+    }
+  }
+}

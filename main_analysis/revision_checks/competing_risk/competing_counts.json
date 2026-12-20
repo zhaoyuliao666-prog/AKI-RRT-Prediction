@@ -1,0 +1,24 @@
+{
+  "n": 7086,
+  "rrt_within_24h": 1368,
+  "died_or_discharged_without_rrt_within_24h": 866,
+  "neither_by_24h": 4852,
+  "pct": {
+    "rrt": 19.3,
+    "competing": 12.2,
+    "neither": 68.5
+  },
+  "by_source": {
+    "MIMIC": {
+      "0": 1707,
+      "1": 522,
+      "2": 140
+    },
+    "eICU": {
+      "0": 3145,
+      "1": 846,
+      "2": 726
+    }
+  },
+  "covariates_complete": 7086
+}

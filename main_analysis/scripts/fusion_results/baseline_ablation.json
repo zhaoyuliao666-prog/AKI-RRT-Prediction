@@ -1,0 +1,91 @@
+{
+  "baselines": [
+    {
+      "name": "LogisticRegression",
+      "test_acc": 0.844851904090268,
+      "test_auc": 0.8599278435344009,
+      "external_acc": 0.8043247827008692,
+      "external_auc": 0.7779173112362837
+    },
+    {
+      "name": "LightGBM",
+      "test_acc": 0.8617771509167842,
+      "test_auc": 0.8896432485733607,
+      "external_acc": 0.8191647233411067,
+      "external_auc": 0.8015166964736962
+    },
+    {
+      "name": "XGBoost",
+      "test_acc": 0.8674188998589563,
+      "test_auc": 0.8858088952998358,
+      "external_acc": 0.8189527241891033,
+      "external_auc": 0.7886108543353545
+    },
+    {
+      "name": "RandomForest",
+      "test_acc": 0.8653032440056417,
+      "test_auc": 0.8696719645813693,
+      "external_acc": 0.8176807292770829,
+      "external_auc": 0.7887854355475754
+    },
+    {
+      "name": "Stacking",
+      "test_acc": 0.8554301833568406,
+      "test_auc": 0.893281053764229,
+      "external_acc": 0.810684757260971,
+      "external_auc": 0.805215598920082
+    },
+    {
+      "name": "LSTM",
+      "threshold": 0.5,
+      "test_auc": 0.8696653019344994,
+      "external_auc": 0.7919304125206094,
+      "source": "train_deep_baselines.py"
+    },
+    {
+      "name": "DuETT_style_transformer",
+      "threshold": 0.5,
+      "test_auc": 0.8634323957878747,
+      "external_auc": 0.7840406732798425,
+      "source": "train_deep_baselines.py (simplified DuETT-style re-implementation)"
+    }
+  ],
+  "ablations": [
+    {
+      "ablation": "Full",
+      "n_features": 40,
+      "test_acc": 0.8554301833568406,
+      "test_auc": 0.893281053764229,
+      "external_acc": 0.810684757260971,
+      "external_auc": 0.805215598920082
+    },
+    {
+      "ablation": "w/o PS",
+      "n_features": 40,
+      "test_acc": 0.8497884344146686,
+      "test_auc": 0.8944936554945183,
+      "external_acc": 0.8041127835488658,
+      "external_auc": 0.8054014243459715
+    },
+    {
+      "ablation": "w/o Lactate&Bicarbonate",
+      "n_features": 37,
+      "test_acc": 0.8469675599435825,
+      "test_auc": 0.8915321089609269,
+      "external_acc": 0.8079287682849269,
+      "external_auc": 0.8060458953293903
+    },
+    {
+      "ablation": "w/o Derived",
+      "n_features": 23,
+      "test_acc": 0.8349788434414669,
+      "test_auc": 0.8763779186557443,
+      "external_acc": 0.8034767860928557,
+      "external_auc": 0.79467917891201
+    }
+  ],
+  "n_train": 4960,
+  "n_test": 1418,
+  "n_val": 708,
+  "n_external": 4717
+}

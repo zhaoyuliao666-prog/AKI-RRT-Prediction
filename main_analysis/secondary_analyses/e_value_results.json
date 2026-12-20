@@ -1,0 +1,74 @@
+{
+  "cohort_n": 7086,
+  "note": "Crude risk ratios from the fused development cohort (train + validation + test). The E-value is the minimum strength of association an unmeasured confounder would need with both predictor and outcome to explain away the observed association (VanderWeele and Ding, 2017).",
+  "results": {
+    "oliguria_k2": {
+      "label": "Severe oliguria (uo_k2 < 0.5 mL/kg/h)",
+      "predictor": "oliguria_k2",
+      "outcome": "a1",
+      "exposed_n": 4387,
+      "unexposed_n": 2699,
+      "exposed_event_rate": 0.2227,
+      "unexposed_event_rate": 0.1449,
+      "risk_ratio": 1.5373,
+      "rr_95ci": [
+        1.3812,
+        1.711
+      ],
+      "e_value_point": 2.4461,
+      "e_value_ci_conservative": 2.1069,
+      "conservative_bound_used": 1.3812
+    },
+    "anuria_k2": {
+      "label": "Anuria (uo_k2 < 0.05 mL/kg/h)",
+      "predictor": "anuria_k2",
+      "outcome": "a1",
+      "exposed_n": 2596,
+      "unexposed_n": 4490,
+      "exposed_event_rate": 0.1988,
+      "unexposed_event_rate": 0.1898,
+      "risk_ratio": 1.0475,
+      "rr_95ci": [
+        0.9496,
+        1.1554
+      ],
+      "e_value_point": 1.2705,
+      "e_value_ci_conservative": 1.0,
+      "conservative_bound_used": 0.9496
+    },
+    "acidosis_k2": {
+      "label": "Severe acidosis (pH_k2 < 7.2)",
+      "predictor": "acidosis_k2",
+      "outcome": "a1",
+      "exposed_n": 2608,
+      "unexposed_n": 4478,
+      "exposed_event_rate": 0.1637,
+      "unexposed_event_rate": 0.2101,
+      "risk_ratio": 0.7791,
+      "rr_95ci": [
+        0.7024,
+        0.8642
+      ],
+      "e_value_point": 1.8866,
+      "e_value_ci_conservative": 1.5834,
+      "conservative_bound_used": 0.8642
+    },
+    "hyperk_k2": {
+      "label": "Hyperkalaemia (K+_k2 > 5.5)",
+      "predictor": "hyperk_k2",
+      "outcome": "a1",
+      "exposed_n": 443,
+      "unexposed_n": 6643,
+      "exposed_event_rate": 0.2596,
+      "unexposed_event_rate": 0.1886,
+      "risk_ratio": 1.3763,
+      "rr_95ci": [
+        1.167,
+        1.6232
+      ],
+      "e_value_point": 2.0959,
+      "e_value_ci_conservative": 1.6084,
+      "conservative_bound_used": 1.167
+    }
+  }
+}

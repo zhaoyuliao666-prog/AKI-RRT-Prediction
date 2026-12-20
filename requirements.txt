@@ -1,0 +1,18 @@
+# Versions used for the reported results (Python 3.14.1)
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3
+statsmodels==0.14.6
+scikit-learn==1.7.2
+lightgbm==4.6.0
+xgboost==3.1.2
+catboost==1.2.10
+shap==0.50.0
+matplotlib==3.10.7
+joblib==1.5.2
+psycopg2-binary==2.9.11
+pytest==9.0.2
+# only for main_analysis/scripts/train_deep_baselines.py
+torch==2.9.1
+# optional (USE_OPTUNA=False for the reported results)
+optuna==4.8.0
