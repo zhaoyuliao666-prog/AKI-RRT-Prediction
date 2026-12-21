@@ -2,6 +2,7 @@
 data/
 *.csv
 !main_analysis/revision_checks/competing_risk/finegray_results.csv
+!main_analysis/revision_checks/subgroup_tests/subgroup_auc_tests.csv
 *.pkl
 *.pt
 *.npz
