@@ -1,0 +1,21 @@
+{
+  "eicu_admissions": 9434,
+  "eicu_patients": 8212,
+  "heldout_admissions": 4717,
+  "heldout_patients": 4351,
+  "patients_in_development_and_heldout": 482,
+  "heldout_admissions_of_those_patients": 656,
+  "heldout_auc_all": 0.8071925092232142,
+  "heldout_auc_without_them": 0.808954792204325,
+  "heldout_auc_without_them_ci95": [
+    0.7921389935371245,
+    0.8261363890823614
+  ],
+  "heldout_n_events_without_them": [
+    4061,
+    661
+  ],
+  "internal_test_admissions_with_patient_in_train_or_val": 91,
+  "internal_auc_all": 0.8940306015370727,
+  "internal_auc_without_them": 0.8997311199438858
+}
